@@ -82,3 +82,6 @@ jspm_packages/
 
 # TernJS port file
 .tern-port
+
+# Price update backups
+server/price-backups/
